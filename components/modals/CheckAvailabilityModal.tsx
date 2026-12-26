@@ -99,7 +99,7 @@ export function CheckAvailabilityModal({
       <DialogContent className="max-w-3xl">
         <DialogHeader>
           <DialogTitle>Check Availability</DialogTitle>
-          <DialogDescription>Preview the mentor's current response window and suggested session times.</DialogDescription>
+          <DialogDescription>Preview the mentor&apos;s current response window and suggested session times.</DialogDescription>
         </DialogHeader>
 
         <div className="mt-4 space-y-4">
