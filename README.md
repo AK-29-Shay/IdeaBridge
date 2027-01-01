@@ -91,7 +91,7 @@ npm run test:e2e
 
 ## Live Demo
 
-- **Web App:** *(Pending Phase 4 Vercel deployment — requires Supabase env vars.)*
+- **Web App:** [https://ideabridge-iota.vercel.app](https://ideabridge-iota.vercel.app)
 
 ## Screenshots
 
